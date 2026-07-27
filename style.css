@@ -5,3 +5,28 @@
 #pokemonSprites{
     display: none;
 }
+
+.nameField{
+    display: flex;
+    flex-direction: column;
+}
+
+.nameField input{
+    padding: 10px;
+    width: 200px;
+}
+
+.nameField label{
+    font-size: 20px;
+}
+
+#button{
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    background-color: rgb(111, 111, 68);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 200px;
+}
