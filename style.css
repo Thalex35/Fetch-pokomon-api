@@ -1,40 +1,108 @@
-*{
+* {
+    box-sizing: border-box;
     margin: 0;
 }
 
-#pokemonSprites{
-    display: none;
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ef5350, #b71c1c);
 }
 
-.nameField{
+body > h1 {
+    position: absolute;
+    top: 45px;
+    color: white;
+    text-align: center;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    text-shadow: 2px 3px 0 #333;
+}
+
+.entering {
+    width: min(100%, 360px);
     display: flex;
     flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    border: 5px solid #242424;
+    border-radius: 20px;
+    background: #f7f7f7;
+    box-shadow: 0 14px 0 #7d1515, 0 22px 35px rgba(0, 0, 0, 0.35);
 }
 
-.nameField input{
-    padding: 10px;
-    width: 200px;
+.nameField {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
 }
 
-.nameField label{
-    font-size: 20px;
+.nameField label {
+    color: #252525;
+    font-size: 1.1rem;
+    font-weight: bold;
 }
 
-#button{
-    padding: 10px 20px;
-    border: 1px solid #ccc;
-    background-color: rgb(111, 111, 68);
+.nameField input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #999;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.nameField input:focus {
+    border-color: #ef5350;
+    box-shadow: 0 0 0 3px rgba(239, 83, 80, 0.25);
+}
+
+#button {
+    width: 100%;
+    padding: 12px 20px;
+    border: 0;
+    border-radius: 8px;
+    background: #ef5350;
     color: white;
-    border-radius: 5px;
     cursor: pointer;
-    font-size: 16px;
-    width: 200px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: transform 0.15s, background-color 0.15s;
 }
 
-.hidden{
+#button:hover {
+    background: #d32f2f;
+    transform: translateY(-2px);
+}
+
+#button:active {
+    transform: translateY(0);
+}
+
+.img {
+    min-height: 180px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #e8e8e8;
+}
+
+#pokemonSprites {
     display: none;
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    image-rendering: pixelated;
 }
 
-.ErrorM{
-    color: tomato;
+.ErrorM {
+    color: #c62828;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.hidden {
+    display: none;
 }
