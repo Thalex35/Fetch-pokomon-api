@@ -11,7 +11,11 @@ async function fetchData(){
         }
 
         const data = await response.json();
-        console.log(data)
+        const pokemonSprites = data.sprites.front_default;
+        const imgElement = document.getElementById("pokemonSprites");
+        
+        imgElement.src = pokemonSprites;
+        imgElement.style.display = "block";
     }
     catch(error){
         console.error(error);
